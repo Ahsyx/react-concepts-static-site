@@ -1,16 +1,63 @@
-# React + Vite
+React Basics Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple static React page built using React + Vite.
+It displays basic information about React, including a header, navbar, and a main content section with a background image.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Built with React + Vite
 
-## React Compiler
+Navbar with logo and title
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Main section with heading, unordered list, and background image
 
-## Expanding the ESLint configuration
+Clean and simple UI
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Beginner-friendly structure
+
+📁 Project Structure
+src/
+  assets/        # images, logos, backgrounds
+  components/
+    Navbar.jsx
+    Main.jsx
+  App.jsx
+  main.jsx
+
+🛠️ Running the Project
+
+Install dependencies:
+
+npm install
+
+
+Start the development server:
+
+npm run dev
+
+
+Open the link shown in the terminal (usually http://localhost:5173/).
+
+🎯 Purpose
+
+This project was created as part of my React learning journey to practice:
+
+JSX
+
+Components
+
+Styling in React
+
+Project structuring
+
+Using Vite as a build tool
+
+📌 Tech Stack
+
+React
+
+Vite
+
+JavaScript
+
+CSS
